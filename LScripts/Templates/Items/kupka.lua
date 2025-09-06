@@ -1,0 +1,5 @@
+o.OnInitTemplate = CItem.StdOnInitTemplate
+
+function kupka:OnCreateEntity()
+  self:PO_Create(BodyTypes.FromMesh, nil, ECollisionGroups.HCGNormalNCWithSelf)
+end
